@@ -1,0 +1,19 @@
+{
+    "name": "emmanuel/twig-app",
+    "description": "Twig version of the ticket app",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Emmanuel\\TwigApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Emmanuel Chikelu"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "twig/twig": "^3.21"
+    }
+}

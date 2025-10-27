@@ -1,0 +1,20 @@
+{% extends "base.html.twig" %}
+{% block content %}
+<section class="max-w-4xl mx-auto">
+  <div class="relative bg-white rounded-2xl shadow-lg p-10 mt-12">
+    <!-- Decorative circle -->
+    <div class="absolute -top-6 -left-6 w-16 h-16 bg-blue-100 rounded-full"></div>
+
+    <h1 class="text-4xl font-extrabold mb-4 text-blue-700">Manage Tickets Effortlessly</h1>
+    <p class="text-gray-600 mb-6">Create, update, and track all your support tickets in one clean dashboard.</p>
+
+    <div class="flex gap-4 justify-center">
+      <a href="/?page=login" class="bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700 transition">Login</a>
+      <a href="/?page=signup" class="bg-gray-200 px-6 py-3 rounded-xl hover:bg-gray-300 transition">Get Started</a>
+    </div>
+
+    <!-- Wave decoration -->
+    <svg class="absolute bottom-0 left-0 w-full" viewBox="0 0 1440 320"><path fill="#3b82f6" fill-opacity="0.1" d="M0,64L40,69.3C80,75,160,85,240,80C320,75,400,53,480,85.3C560,117,640,203,720,224C800,245,880,203,960,186.7C1040,171,1120,181,1200,186.7C1280,192,1360,192,1400,192L1440,192L1440,0L1400,0C1360,0,1280,0,1200,0C1120,0,1040,0,960,0C880,0,800,0,720,0C640,0,560,0,480,0C400,0,320,0,240,0C160,0,80,0,40,0L0,0Z"></path></svg>
+  </div>
+</section>
+{% endblock %}

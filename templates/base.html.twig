@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TicketApp – {{ title|default('Home') }}</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Optional: custom theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            open: '#22c55e',
+            in_progress: '#f59e0b',
+            closed: '#9ca3af',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-900 min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md py-4">
+    <div class="max-w-6xl mx-auto flex justify-between items-center px-4">
+      <a href="/" class="text-2xl font-bold text-blue-600">TicketApp</a>
+      <div class="space-x-4">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <a href="/?page=login" class="hover:text-blue-600">Login</a>
+        <a href="/?page=signup" class="hover:text-blue-600">Signup</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="flex-grow flex flex-col items-center justify-center text-center p-6">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 text-sm text-gray-500 py-4 mt-8">
+    <div class="text-center">© 2025 TicketApp. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>
